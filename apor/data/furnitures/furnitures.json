@@ -1,0 +1,622 @@
+{
+  "furniture": {
+    "UNPLACED": {
+      "room": ["Bedroom", "Bathroom", "Kitchen", "LivingRoom", "Office"],
+      "allow_multiple": false,
+      "variations": {
+        "default": {
+          "description": "A virtual placeholder for objects that are not placed in the scene.",
+          "surfaces": [
+            { "type": "unplaced", "requires_interaction": false }
+          ]
+        }
+      }
+    },
+    "Fridge": {
+      "room": ["Kitchen"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A main compartment with three identical shelves stacked vertically. Classic model with a single door. Nothing is stored in the door.",
+          "surfaces": [
+            { "type": "top_shelf", "requires_interaction": true },
+            { "type": "middle_shelf", "requires_interaction": true },
+            { "type": "bottom_shelf", "requires_interaction": true }
+          ]
+        },
+        "medium": {
+          "description": "Three internal shelves and three shallow bins attached vertically to the inner side of the door.",
+          "surfaces": [
+            { "type": "top_shelf", "requires_interaction": true },
+            { "type": "middle_shelf", "requires_interaction": true },
+            { "type": "bottom_shelf", "requires_interaction": true },
+            { "type": "door_bin_upper", "requires_interaction": true },
+            { "type": "door_bin_middle", "requires_interaction": true },
+            { "type": "door_bin_lower", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "Two internal shelves of different sizes, a large enclosed compartment at the bottom, and two asymmetric bins on the door.",
+          "surfaces": [
+            { "type": "narrow_upper_shelf", "requires_interaction": true },
+            { "type": "wide_lower_shelf", "requires_interaction": true },
+            { "type": "bottom_drawer", "requires_interaction": true },
+            { "type": "small_door_bin", "requires_interaction": true },
+            { "type": "large_door_bin", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Cabinet": {
+      "room": ["Kitchen", "Bathroom"],
+      "allow_multiple": true,
+      "variations": {
+        "simple": {
+          "description": "A tall vertical cabinet with three identical internal shelves, evenly spaced.",
+          "surfaces": [
+            { "type": "top_shelf", "requires_interaction": true },
+            { "type": "middle_shelf", "requires_interaction": true },
+            { "type": "bottom_shelf", "requires_interaction": true }
+          ]
+        },
+        "medium": {
+          "description": "A rectangular cabinet with a 2x2 grid of compartments. All compartments are open and identical.",
+          "surfaces": [
+            { "type": "upper_left_compartment", "requires_interaction": true },
+            { "type": "upper_right_compartment", "requires_interaction": true },
+            { "type": "lower_left_compartment", "requires_interaction": true },
+            { "type": "lower_right_compartment", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "An asymmetric cabinet with two shelves on one side, a deep compartment below, and a narrow vertical space on the other.",
+          "surfaces": [
+            { "type": "upper_shelf", "requires_interaction": true },
+            { "type": "lower_shelf", "requires_interaction": true },
+            { "type": "deep_bottom_compartment", "requires_interaction": true },
+            { "type": "side_vertical_slot", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Countertop": {
+      "room": ["Kitchen"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A single horizontal surface, uninterrupted and fully open.",
+          "surfaces": [
+            { "type": "flat_surface", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A continuous countertop divided into three clearly separated zones, aligned side by side.",
+          "surfaces": [
+            { "type": "left_zone", "requires_interaction": false },
+            { "type": "center_zone", "requires_interaction": false },
+            { "type": "right_zone", "requires_interaction": false }
+          ]
+        },
+        "complex": {
+          "description": "An L-shaped countertop with multiple sections of varying size, including a recessed corner area and a raised platform.",
+          "surfaces": [
+            { "type": "long_section", "requires_interaction": false },
+            { "type": "short_section", "requires_interaction": false },
+            { "type": "corner_section", "requires_interaction": false },
+            { "type": "raised_platform", "requires_interaction": false }
+          ]
+        }
+      }
+    },
+    "DrawerUnit": {
+      "room": ["Bedroom", "Bathroom", "Office", "Kitchen"],
+      "allow_multiple": true,
+      "variations": {
+        "simple": {
+          "description": "A single pull-out drawer within a compact structure.",
+          "surfaces": [
+            { "type": "main_drawer", "requires_interaction": true }
+          ]
+        },
+        "medium": {
+          "description": "A vertical unit with three drawers of equal size stacked vertically.",
+          "surfaces": [
+            { "type": "top_drawer", "requires_interaction": true },
+            { "type": "middle_drawer", "requires_interaction": true },
+            { "type": "bottom_drawer", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "An asymmetric set of drawers: two small ones on top and one deep drawer below.",
+          "surfaces": [
+            { "type": "left_top_drawer", "requires_interaction": true },
+            { "type": "right_top_drawer", "requires_interaction": true },
+            { "type": "deep_bottom_drawer", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Freezer": {
+      "room": ["Kitchen"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A small freezer with two identical stacked compartments behind a door.",
+          "surfaces": [
+            { "type": "upper_compartment", "requires_interaction": true },
+            { "type": "lower_compartment", "requires_interaction": true }
+          ]
+        },
+        "medium": {
+          "description": "A vertical freezer with three pull-out drawers behind a main door.",
+          "surfaces": [
+            { "type": "top_drawer", "requires_interaction": true },
+            { "type": "middle_drawer", "requires_interaction": true },
+            { "type": "bottom_drawer", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "A freezer with an upper door section of open compartments and a bottom drawer-style freezer unit.",
+          "surfaces": [
+            { "type": "upper_left_compartment", "requires_interaction": true },
+            { "type": "upper_right_compartment", "requires_interaction": true },
+            { "type": "bottom_drawer", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Pantry": {
+      "room": ["Kitchen"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A narrow tall pantry with three internal shelves behind a single door.",
+          "surfaces": [
+            { "type": "top_shelf", "requires_interaction": true },
+            { "type": "middle_shelf", "requires_interaction": true },
+            { "type": "bottom_shelf", "requires_interaction": true }
+          ]
+        },
+        "medium": {
+          "description": "A wide pantry cabinet with two vertical columns of shelves behind double doors.",
+          "surfaces": [
+            { "type": "left_top_shelf", "requires_interaction": true },
+            { "type": "left_bottom_shelf", "requires_interaction": true },
+            { "type": "right_top_shelf", "requires_interaction": true },
+            { "type": "right_bottom_shelf", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "A pantry with sliding drawers on the bottom and open compartments on top.",
+          "surfaces": [
+            { "type": "upper_left_compartment", "requires_interaction": false },
+            { "type": "upper_right_compartment", "requires_interaction": false },
+            { "type": "lower_left_drawer", "requires_interaction": true },
+            { "type": "lower_right_drawer", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "CoffeeTable": {
+      "room": ["LivingRoom"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A small, low table with a single open surface.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A rectangular coffee table with an open shelf below the main surface.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false },
+            { "type": "lower_shelf", "requires_interaction": false }
+          ]
+        },
+        "complex": {
+          "description": "A coffee table with a top surface used for placing items, which lifts to reveal a hidden storage compartment inside the structure, along with a side drawer.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false },
+            { "type": "hidden_storage", "requires_interaction": true },
+            { "type": "side_drawer", "requires_interaction": true }          ]
+        }
+      }
+    },
+    "WallUnit": {
+      "room": ["LivingRoom", "Bedroom", "Office", "Bathroom", "Kitchen"],
+      "allow_multiple": true,
+      "variations": {
+        "simple": {
+          "description": "A vertical open shelf with three evenly spaced surfaces.",
+          "surfaces": [
+            { "type": "top_shelf", "requires_interaction": false },
+            { "type": "middle_shelf", "requires_interaction": false },
+            { "type": "bottom_shelf", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A symmetrical grid of six open compartments arranged in two rows and three columns.",
+          "surfaces": [
+            { "type": "row1_col1", "requires_interaction": false },
+            { "type": "row1_col2", "requires_interaction": false },
+            { "type": "row1_col3", "requires_interaction": false },
+            { "type": "row2_col1", "requires_interaction": false },
+            { "type": "row2_col2", "requires_interaction": false },
+            { "type": "row2_col3", "requires_interaction": false }
+          ]
+        },
+        "complex": {
+          "description": "An asymmetric wall-mounted shelving unit with five cube compartments. Two are closed and require interaction, three are open.",
+          "surfaces": [
+            { "type": "left_closed_cube", "requires_interaction": true },
+            { "type": "left_open_cube", "requires_interaction": false },
+            { "type": "center_open_cube", "requires_interaction": false },
+            { "type": "right_closed_cube", "requires_interaction": true },
+            { "type": "right_open_cube", "requires_interaction": false }
+          ]
+        }
+      }
+    },
+    "TVStand": {
+      "room": ["LivingRoom"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A low rectangular stand with a single open shelf below the surface.",
+          "surfaces": [
+            { "type": "open_shelf", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A TV stand with two side cabinets and a central open shelf.",
+          "surfaces": [
+            { "type": "left_cabinet", "requires_interaction": true },
+            { "type": "center_top_open_shelf", "requires_interaction": false },
+            { "type": "center_bottom_open_shelf", "requires_interaction": false },
+            { "type": "right_cabinet", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "A wide asymmetric TV stand with a sliding panel on one side, a drawer on the other, and two open compartments in the center.",
+          "surfaces": [
+            { "type": "left_sliding_panel_compartment", "requires_interaction": true },
+            { "type": "left_open_compartment", "requires_interaction": false },
+            { "type": "right_open_compartment", "requires_interaction": false },
+            { "type": "right_drawer", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Bookcase": {
+      "room": ["LivingRoom", "Office", "Bedroom"],
+      "allow_multiple": true,
+      "variations": {
+        "simple": {
+          "description": "A vertical open shelving unit with four evenly spaced shelves.",
+          "surfaces": [
+            { "type": "top_shelf", "requires_interaction": false },
+            { "type": "upper_middle_shelf", "requires_interaction": false },
+            { "type": "lower_middle_shelf", "requires_interaction": false },
+            { "type": "bottom_shelf", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A 3x2 grid shelving unit with six equal open compartments.",
+          "surfaces": [
+            { "type": "row1_col1", "requires_interaction": false },
+            { "type": "row1_col2", "requires_interaction": false },
+            { "type": "row2_col1", "requires_interaction": false },
+            { "type": "row2_col2", "requires_interaction": false },
+            { "type": "row3_col1", "requires_interaction": false },
+            { "type": "row3_col2", "requires_interaction": false }
+          ]
+        },
+        "complex": {
+          "description": "A tall bookcase with three open shelves in the upper section, two small side-by-side drawers below, and a large drawer at the bottom.",
+          "surfaces": [
+            { "type": "top_shelf", "requires_interaction": false },
+            { "type": "middle_shelf", "requires_interaction": false },
+            { "type": "lower_shelf", "requires_interaction": false },
+            { "type": "left_drawer", "requires_interaction": true },
+            { "type": "right_drawer", "requires_interaction": true },
+            { "type": "bottom_drawer", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Chest": {
+      "room": ["Bedroom", "LivingRoom"],
+      "allow_multiple": true,
+      "variations": {
+        "simple": {
+          "description": "A basic wooden chest with a liftable lid revealing a single storage compartment.",
+          "surfaces": [
+            { "type": "main_compartment", "requires_interaction": true }
+          ]
+        },
+        "medium": {
+          "description": "A segmented chest with two adjacent open compartments accessible from the top.",
+          "surfaces": [
+            { "type": "left_bin", "requires_interaction": false },
+            { "type": "right_bin", "requires_interaction": false }
+          ]
+        },
+        "complex": {
+          "description": "A multifunctional chest with a liftable top compartment and two front-facing drawers.",
+          "surfaces": [
+            { "type": "top_compartment", "requires_interaction": true },
+            { "type": "left_drawer", "requires_interaction": true },
+            { "type": "right_drawer", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Bed": {
+      "room": ["Bedroom"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A standard bed without built-in storage. The top surface is occasionally used to leave items temporarily.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A bed with two pull-out drawers underneath the frame for storage.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false },
+            { "type": "left_underbed_drawer", "requires_interaction": true },
+            { "type": "right_underbed_drawer", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "A bed with two under-frame drawers and a headboard that includes three open compartments.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false },
+            { "type": "left_underbed_drawer", "requires_interaction": true },
+            { "type": "right_underbed_drawer", "requires_interaction": true },
+            { "type": "headboard_left_compartment", "requires_interaction": false },
+            { "type": "headboard_center_compartment", "requires_interaction": false },
+            { "type": "headboard_right_compartment", "requires_interaction": false }
+          ]
+        }
+      }
+    },
+    "Nightstand": {
+      "room": ["Bedroom"],
+      "allow_multiple": true,
+      "variations": {
+        "simple": {
+          "description": "A small bedside table with a single open shelf below the top surface.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false },
+            { "type": "open_shelf", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A nightstand with one drawer and a shelf beneath it.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false },
+            { "type": "drawer", "requires_interaction": true },
+            { "type": "lower_shelf", "requires_interaction": false }
+          ]
+        },
+        "complex": {
+          "description": "A nightstand with two stacked drawers and a hidden compartment accessible via a sliding panel.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false },
+            { "type": "top_drawer", "requires_interaction": true },
+            { "type": "bottom_drawer", "requires_interaction": true },
+            { "type": "hidden_compartment", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Dresser": {
+      "room": ["Bedroom"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A vertical dresser with three identical drawers stacked one above the other.",
+          "surfaces": [
+            { "type": "top_drawer", "requires_interaction": true },
+            { "type": "middle_drawer", "requires_interaction": true },
+            { "type": "bottom_drawer", "requires_interaction": true }
+          ]
+        },
+        "medium": {
+          "description": "A wide dresser with two symmetrical columns of drawers.",
+          "surfaces": [
+            { "type": "left_top_drawer", "requires_interaction": true },
+            { "type": "left_bottom_drawer", "requires_interaction": true },
+            { "type": "right_top_drawer", "requires_interaction": true },
+            { "type": "right_bottom_drawer", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "A dresser with five drawers and one open shelf at the top for frequently used items.",
+          "surfaces": [
+            { "type": "top_open_shelf", "requires_interaction": false },
+            { "type": "top_left_drawer", "requires_interaction": true },
+            { "type": "top_right_drawer", "requires_interaction": true },
+            { "type": "middle_drawer", "requires_interaction": true },
+            { "type": "bottom_left_drawer", "requires_interaction": true },
+            { "type": "bottom_right_drawer", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Wardrobe": {
+      "room": ["Bedroom"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A freestanding open clothes rack with a single hanging bar and no enclosure.",
+          "surfaces": [
+            { "type": "hanging_bar", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A two-door wardrobe with a hanging section and shelves on the side.",
+          "surfaces": [
+            { "type": "hanging_section", "requires_interaction": true },
+            { "type": "side_top_shelf", "requires_interaction": true },
+            { "type": "side_center_shelf", "requires_interaction": true },
+            { "type": "side_bottom_shelf", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "A large wardrobe with a central hanging section, two drawers at the bottom, and a small top compartment above the hanger.",
+          "surfaces": [
+            { "type": "hanging_section", "requires_interaction": true },
+            { "type": "top_compartment", "requires_interaction": true },
+            { "type": "left_bottom_drawer", "requires_interaction": true },
+            { "type": "right_bottom_drawer", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Shower": {
+      "room": ["Bathroom"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A shower with no dedicated storage, only the floor surface is occasionally used.",
+          "surfaces": [
+            { "type": "floor_surface", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A shower with an integrated wall niche for storing personal care items.",
+          "surfaces": [
+            { "type": "floor_surface", "requires_interaction": false },
+            { "type": "wall_niche", "requires_interaction": false }
+          ]
+        },
+        "complex": {
+          "description": "A shower with a wall niche and two corner-mounted shelves for additional storage.",
+          "surfaces": [
+            { "type": "floor_surface", "requires_interaction": false },
+            { "type": "wall_niche", "requires_interaction": false },
+            { "type": "corner_shelf_upper", "requires_interaction": false },
+            { "type": "corner_shelf_lower", "requires_interaction": false }
+          ]
+        }
+      }
+    },
+    "Bathtub": {
+      "room": ["Bathroom"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A standard bathtub with no dedicated storage, but the rim is occasionally used to place items.",
+          "surfaces": [
+            { "type": "rim_surface", "requires_interaction": false }
+          ]
+        }
+      }
+    },
+    "Basket": {
+      "room": ["Bathroom", "LivingRoom", "Office", "Kitchen"],
+      "allow_multiple": true,
+      "variations": {
+        "simple": {
+          "description": "A basic open basket with no lid and a single open compartment.",
+          "surfaces": [
+            { "type": "basket_compartment", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A basket with a hinged lid covering a single compartment. Requires opening to access contents.",
+          "surfaces": [
+            { "type": "basket_compartment", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "A set of two stackable baskets with individual compartments.",
+          "surfaces": [
+            { "type": "top_basket", "requires_interaction": false },
+            { "type": "bottom_basket", "requires_interaction": false }
+          ]
+        }
+      }
+    },
+    "Desk": {
+      "room": ["Office", "Bedroom"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A flat-top desk without any storage, used only as a working surface.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A desk with a top surface and two drawers on one side.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false },
+            { "type": "upper_drawer", "requires_interaction": true },
+            { "type": "lower_drawer", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "A desk with a top surface, three drawers, and a hidden compartment beneath the surface panel.",
+          "surfaces": [
+            { "type": "top_surface", "requires_interaction": false },
+            { "type": "left_drawer", "requires_interaction": true },
+            { "type": "right_drawer", "requires_interaction": true },
+            { "type": "center_drawer", "requires_interaction": true },
+            { "type": "hidden_panel_compartment", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Sofa": {
+      "room": ["LivingRoom"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A standard sofa with no dedicated storage. The seat or the backrest is sometimes used to leave items temporarily.",
+          "surfaces": [
+            { "type": "seat_surface", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A sofa with a liftable seat revealing an internal compartment. The seat or the backrest is sometimes used to leave items temporarily.",
+          "surfaces": [
+            { "type": "seat_surface", "requires_interaction": false },
+            { "type": "internal_seat_storage", "requires_interaction": true }
+          ]
+        },
+        "complex": {
+          "description": "A sofa with a liftable seat revealing an internal compartment, and a hidden drawer in the armrest. The seat or the backrest is sometimes used to leave items temporarily.",
+          "surfaces": [
+            { "type": "seat_surface", "requires_interaction": false },
+            { "type": "internal_seat_storage", "requires_interaction": true },
+            { "type": "armrest_drawer", "requires_interaction": true }
+          ]
+        }
+      }
+    },
+    "Armchair": {
+      "room": ["LivingRoom", "Bedroom", "Office"],
+      "allow_multiple": false,
+      "variations": {
+        "simple": {
+          "description": "A standard cushioned armchair with no storage. The seat or the backrest are sometimes used to place items temporarily.",
+          "surfaces": [
+            { "type": "seat_surface", "requires_interaction": false }
+          ]
+        },
+        "medium": {
+          "description": "A multifunctional armchair with a seat lift compartment. The seat or the backrest are sometimes used to place items temporarily.",
+          "surfaces": [
+            { "type": "seat_surface", "requires_interaction": false },
+            { "type": "internal_seat_compartment", "requires_interaction": true }
+          ]
+        }
+      }
+    }
+  }
+}

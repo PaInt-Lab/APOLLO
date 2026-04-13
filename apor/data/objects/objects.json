@@ -1,0 +1,9162 @@
+{
+  "objects": [
+    {
+      "name": "AftershaveBalm",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "AirFreshenerSpray",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "AlarmClock",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Office"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Efficient",
+        "Frequency",
+        "HighReach",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "AlumBlock",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "AluminumFoil",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "AluminumFoilRoll",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "silver"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "AmberDropperBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "amber"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "Apple",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "green",
+        "red",
+        "yellow"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "Apron",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "red",
+        "striped",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "AromaDiffuser",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "ArtBook",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Room",
+        "Taxonomic",
+        "Visual"
+      ]
+    },
+    {
+      "name": "AwardPlaque",
+      "fragile": true,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "wood"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "Backpack",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "gray"
+      ],
+      "profiles": [
+        "Frequency",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "BallpointPen",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "BallpointPenPack",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Banana",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "yellow"
+      ],
+      "profiles": [
+        "Ladybug",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "BarSoap",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "BaseballBat",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "wood"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "BaseballCap",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "red"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "BasketBall",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "orange"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "BathBomb",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "pink",
+        "white"
+      ],
+      "profiles": [
+        "Bee",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "BathBrush",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "BathMat",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "LowReach",
+        "Room"
+      ]
+    },
+    {
+      "name": "BathSalt",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "BathSaltPouch",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "BathThermometer",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "BathTowel",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Efficient",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "BatteryCharger",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "BatteryPack",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Stockpiler",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "BeadedCurtain",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "BedRunner",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "gray"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "BedSheet",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "BedsideCarafe",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "smoke",
+        "transparent"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "BinderClipSet",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "Blanket",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "gray"
+      ],
+      "profiles": [
+        "Frequency",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "BleachBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Blender",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "BlueLightGlasses",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "tortoise"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "BluetoothRemoteShutter",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "BluetoothSpeaker",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Bee",
+        "Butterfly",
+        "HighReach",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "BoardGame",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "multicolor",
+        "red"
+      ],
+      "profiles": [
+        "Frequency",
+        "LowReach",
+        "Room",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "BodyWashBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "Book",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "blue",
+        "brown",
+        "red"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Butterfly",
+        "Frequency",
+        "HighReach",
+        "LowReach",
+        "Taxonomic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "Bookmark",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "brown"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "BookStack",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "Boots",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "brown"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "Bottle",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "blue",
+        "brown",
+        "green",
+        "transparent"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "BottledWater",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "transparent"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "BottleOpener",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "Bowl",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "blue",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Frequency",
+        "HighReach",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "Box",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "brown",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "BoxCutter",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "yellow"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "BoxGrater",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "Bread",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "brown",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "BreadKnife",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "BreadLoaf",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "brown",
+        "white"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "ButterKnife",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "CableTies",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "CableVelcroStrap",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Calculator",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Zonal"
+      ]
+    },
+    {
+      "name": "Camera",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "Candle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Frequency",
+        "HighReach",
+        "Ladybug",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "CandleHolder",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "silver"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "CandlePack",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "CannedFood",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "metal"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "CanOpener",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Ladybug",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "CanvasPanel",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "Carafe",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "smoke",
+        "transparent"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "CardReader",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "CastIronPan",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "CD",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "CellPhone",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "CeramicBird",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "CeramicFigurine",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental",
+        "Visual",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "CeramicFrog",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "CeramicMushroom",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "red",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "CeramicPitcher",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "CeramicRamekin",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "CeramicSphere",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "CeramicVase",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "black",
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "CerealBox",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "red",
+        "yellow"
+      ],
+      "profiles": [
+        "Butterfly",
+        "HighReach"
+      ]
+    },
+    {
+      "name": "ChargingCable",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Efficient",
+        "Ladybug",
+        "LowReach",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "ChefKnife",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee",
+        "Frequency",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "ChessSet",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "ChopsticksPair",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "wood"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "CitrusJuicer",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "white",
+        "yellow"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "CitrusZester",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "yellow"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Clipboard",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "ClipOnLamp",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Cloth",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "blue",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "Coaster",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown",
+        "gray"
+      ],
+      "profiles": [
+        "Ladybug",
+        "LowReach",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "CoffeeBeansBag",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown"
+      ],
+      "profiles": [
+        "Stockpiler",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "CoffeeMaker",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Frequency"
+      ]
+    },
+    {
+      "name": "CoinPouch",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "brown"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "Colander",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Bee",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "CologneBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "amber",
+        "blue",
+        "transparent"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "ColoredPencilSet",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "Comb",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "tortoise"
+      ],
+      "profiles": [
+        "HighReach"
+      ]
+    },
+    {
+      "name": "Compass",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "metal"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "ConcertWristband",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "red",
+        "yellow"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "ConditionerBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "LowReach",
+        "Taxonomic",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "ContactLensCase",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "ContactLensSolutionBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "transparent"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "Cookbook",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "brown",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "CookieCutter",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "silver"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "CookingOilBottle",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "transparent",
+        "yellow"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "CorrectionTape",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "CottonPadPack",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "CottonRounds",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "CottonSwabJar",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "HighReach",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "CottonSwabs",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Bee",
+        "Efficient",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "CreditCard",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "blue",
+        "gold",
+        "red"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "CrystalCandleStick",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "CrystalCluster",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "amethyst",
+        "clear",
+        "rose"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "CrystalDecanter",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "CrystalSphere",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "amethyst",
+        "clear",
+        "rose"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "Cup",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "CuttingBoard",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Bee",
+        "Efficient",
+        "Frequency",
+        "Room",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "CuttingMat",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "DecorativeBowl",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "HighReach"
+      ]
+    },
+    {
+      "name": "DecorativeHourglass",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "transparent"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "DecorativeNapkin",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "black",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "DecorativePlate",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "gold",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "DeodorantStick",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient",
+        "Frequency",
+        "Ladybug",
+        "Room",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "DeskFan",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "DeskLamp",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "HighReach"
+      ]
+    },
+    {
+      "name": "DeskMat",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "brown",
+        "gray"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "Diary",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "brown"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "DishSoapBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "transparent"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient"
+      ]
+    },
+    {
+      "name": "DishSponge",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "green",
+        "yellow"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "DishTowel",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "Doily",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "DoorStop",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "DotGridNotebook",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "DreamCatcher",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "brown",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "DriedFlowerBundle",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "brown",
+        "purple"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Sentimental",
+        "Visual"
+      ]
+    },
+    {
+      "name": "DriedHerbBundle",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "green"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "DriedLavender",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "purple"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "DuctTapeRoll",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Dumbbell",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "DutchOven",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "red"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "DuvetCoverSet",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Earbuds",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Efficient",
+        "Frequency",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "EarPlugsPair",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "orange",
+        "yellow"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "Egg",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "brown",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "EggCarton",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "EggCup",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "ElectricKettle",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Frequency"
+      ]
+    },
+    {
+      "name": "ElectricToothbrush",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "EmbroideryHoop",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "EnvelopePack",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "manila",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Epilator",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "pink",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Eraser",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "pink",
+        "white"
+      ],
+      "profiles": [
+        "Bee",
+        "Butterfly",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "EspressoCup",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "EthernetCable",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "EucalyptusBundle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "green"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "ExtensionCord",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "orange",
+        "white"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "ExternalHardDrive",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "HighReach",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "ExternalSSD",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "ExtraBlanket",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "gray"
+      ],
+      "profiles": [
+        "Zonal"
+      ]
+    },
+    {
+      "name": "EyebrowRazor",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "pink",
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "EyeDrops",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "transparent"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "FabricScissors",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "FaceCleanserTube",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Thematic"
+      ]
+    },
+    {
+      "name": "FaceMaskSheet",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "FaceMoisturizerTube",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "FaceSerumBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "amber",
+        "transparent"
+      ],
+      "profiles": [
+        "HighReach"
+      ]
+    },
+    {
+      "name": "FaceTowel",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist",
+        "HighReach"
+      ]
+    },
+    {
+      "name": "FaceWashTube",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "FauxPlant",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "green"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "FilmCamera",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "FineTipMarker",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "FirstAidKit",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "red",
+        "white"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "Flashlight",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Efficient",
+        "Stockpiler",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "FloorLamp",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "HighReach"
+      ]
+    },
+    {
+      "name": "FlossPack",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "FoodScale",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "FoodThermometer",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "Footstool",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "brown",
+        "gray"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "Fork",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "FountainPen",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "FragranceSachet",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "FramedCertificate",
+      "fragile": true,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "wood"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "FramedPoster",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "FridgeMagnet",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "red",
+        "yellow"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "FriendshipBracelet",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "FryingPan",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Frequency",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "GameController",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "Ladybug",
+        "LowReach",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "GameDiceSet",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "GarlicBulb",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "GarlicPress",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "GarmentSteamer",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "GiftTagSet",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "brown",
+        "white"
+      ],
+      "profiles": [
+        "Thematic"
+      ]
+    },
+    {
+      "name": "GlassCylinderVase",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "smoke",
+        "transparent"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "Glasses",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "tortoise"
+      ],
+      "profiles": [
+        "Efficient",
+        "HighReach"
+      ]
+    },
+    {
+      "name": "GlassPumpBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "amber",
+        "smoke",
+        "transparent"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "GlassVase",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "smoke",
+        "transparent"
+      ],
+      "profiles": [
+        "Visual",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "GlueGun",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "GlueStickPack",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "purple",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "GooseneckKettle",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "GraduationCap",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "GraphPaperPad",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "GuitarPick",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "HairBrush",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown",
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "HighReach",
+        "Ladybug",
+        "LowReach",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "HairClipSet",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "HairComb",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "tortoise"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "HairDryer",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "red",
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "HairGelTube",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "HairRollerSet",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "pink"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "HairSerumBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "amber",
+        "transparent"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "HairTieSet",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "HandCreamTube",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "HandheldVacuum",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "HandmadeSoap",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "cream",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "HandSanitizerBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient"
+      ]
+    },
+    {
+      "name": "HandSoap",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "HandSoapRefill",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "HandTowel",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "beige",
+        "blue",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Cluttercore",
+        "HighReach",
+        "Sentimental",
+        "Taxonomic",
+        "Visual"
+      ]
+    },
+    {
+      "name": "HandwrittenLetter",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "Hanger",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Frequency",
+        "Room"
+      ]
+    },
+    {
+      "name": "HardcoverNovel",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "Harmonica",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "Hat",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "brown"
+      ],
+      "profiles": [
+        "HighReach"
+      ]
+    },
+    {
+      "name": "HDMICable",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Headphones",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Frequency",
+        "HighReach",
+        "LowReach",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "HeatingPad",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "gray"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "HeatPack",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "gray"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Highlighter",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "orange",
+        "pink",
+        "yellow"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Ladybug",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "HighlighterSet",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "orange",
+        "pink",
+        "yellow"
+      ],
+      "profiles": [
+        "Room"
+      ]
+    },
+    {
+      "name": "HolePunch",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "HoneyJar",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "amber",
+        "transparent"
+      ],
+      "profiles": [
+        "Butterfly",
+        "HighReach"
+      ]
+    },
+    {
+      "name": "HotGlueSticksPack",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "Hourglass",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "transparent"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "HousePlant",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "green"
+      ],
+      "profiles": [
+        "Frequency",
+        "HighReach"
+      ]
+    },
+    {
+      "name": "IncenseBurner",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brass",
+        "wood"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "IncenseCones",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "IndexCardPack",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "IndexCards",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "IndexDividers",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "IndexTabs",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "pink",
+        "yellow"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "InkBottle",
+      "fragile": true,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "InsectRepellentSpray",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "InstantReadThermometer",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "ItemTrackerTag",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "JarOpener",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "red"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "Jeans",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "JewelryPolishingCloth",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "JewelryRing",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "gold",
+        "silver"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "JigsawPuzzle",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "Journal",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "brown"
+      ],
+      "profiles": [
+        "Bee",
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "Kettle",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "Office"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Cluttercore",
+        "Efficient",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Keyboard",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Efficient",
+        "Frequency",
+        "HighReach",
+        "LowReach",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "KeyChain",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "red",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "Keychain",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "red",
+        "silver"
+      ],
+      "profiles": [
+        "Efficient",
+        "Frequency",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "Keys",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Ladybug",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "KitchenTimer",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Knife",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "KnittingNeedles",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "bamboo",
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "LabelMaker",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "LabelSheetSet",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Ladle",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Room"
+      ]
+    },
+    {
+      "name": "LanyardBadge",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "red"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "Laptop",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "gray",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Efficient",
+        "Frequency",
+        "Ladybug",
+        "LowReach",
+        "Room",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "LavaLamp",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "purple",
+        "red"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "LEDLightStrip",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Room",
+        "Visual"
+      ]
+    },
+    {
+      "name": "Lemon",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "yellow"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "LetterOpener",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "Lettuce",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "green"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "LightBulbSet",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Lighter",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "red"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "LinenCushion",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "LinenPillowcase",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "LinenSprayBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "amber",
+        "transparent"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "LintBrush",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "LintRoller",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Efficient",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "LipBalmStick",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "Loofah",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "LotionDispenser",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "Magazine",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "HighReach",
+        "Ladybug",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "MakeupBrush",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "rose",
+        "white"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "MakeupPalette",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "MarbleCoaster",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "MarbleObelisk",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "Marker",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "MatchesBox",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "brown",
+        "red"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "MeasuringCup",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "LowReach",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "MeasuringSpoonSet",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Room",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "MeasuringTape",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white",
+        "yellow"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "MechanicalPencil",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Bee",
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "MedalRibbon",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "Metronome",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "MicrofiberClothSet",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "yellow"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "MicroplaneGrater",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "MilkCarton",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "MiniGlobe",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "MinimalAlarmClock",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "MinimalDeskClock",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "MinimalistClock",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "MixingBowl",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "steel",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "LowReach",
+        "Room",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "Monitor",
+      "fragile": true,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "HighReach"
+      ]
+    },
+    {
+      "name": "Mouse",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Efficient",
+        "Frequency",
+        "HighReach",
+        "LowReach",
+        "Room",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "MouthwashBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient",
+        "HighReach",
+        "Stockpiler",
+        "Taxonomic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "Mug",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "beige",
+        "black",
+        "blue",
+        "red",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Bee",
+        "Butterfly",
+        "Cluttercore",
+        "Efficient",
+        "Exclusionist",
+        "Frequency",
+        "HighReach",
+        "Ladybug",
+        "Room",
+        "Sentimental",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "MusicBox",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "NailBrush",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "NailClippers",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Efficient",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "NailFile",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "pink"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "NailPolishBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "clear",
+        "pink",
+        "red"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "NailScissors",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "NasalSpray",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Necklace",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "gold",
+        "silver"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "Newspaper",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "NightLight",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "white",
+        "yellow"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "NightstandLamp",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "HighReach",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "NoiseMeter",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "Notebook",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "brown",
+        "red"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Frequency",
+        "HighReach",
+        "LowReach",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "OilBottle",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "transparent"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "OldPhone",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "OliveOilBottle",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "transparent"
+      ],
+      "profiles": [
+        "Butterfly",
+        "HighReach",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "OliveOilCruet",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "transparent"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "Onion",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "red",
+        "white",
+        "yellow"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "Orange",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "orange"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "OvenMitt",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "red"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "PaintBrushSet",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "wood"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "Pajamas",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "gray",
+        "pink"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "Pan",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "PandaFigurine",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "PaperClipSet",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "PaperTowelRoll",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Paperweight",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "gold",
+        "transparent"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Visual"
+      ]
+    },
+    {
+      "name": "PastaPack",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "yellow"
+      ],
+      "profiles": [
+        "Stockpiler",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "PastryBrush",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Pen",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Frequency",
+        "HighReach",
+        "Ladybug",
+        "LowReach",
+        "Room",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "Pencil",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "yellow"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "PenSet",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "PepperMill",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Exclusionist",
+        "HighReach"
+      ]
+    },
+    {
+      "name": "PepperShaker",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "silver",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "PerfumeBottle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "amber",
+        "black",
+        "blue",
+        "transparent"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "HighReach",
+        "Sentimental",
+        "Thematic",
+        "Visual"
+      ]
+    },
+    {
+      "name": "PhoneCharger",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient",
+        "Frequency",
+        "HighReach",
+        "Ladybug",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "PhotoAlbum",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "black",
+        "brown",
+        "gray"
+      ],
+      "profiles": [
+        "Exclusionist",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "PhotoClipString",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "PictureFrame",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "HighReach",
+        "Room",
+        "Sentimental",
+        "Visual"
+      ]
+    },
+    {
+      "name": "Pillow",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "beige",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Frequency",
+        "Room",
+        "Taxonomic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "PillowMist",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "amber",
+        "transparent"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "PlantPot",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "terracotta",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "LowReach",
+        "Taxonomic",
+        "Visual"
+      ]
+    },
+    {
+      "name": "PlasticWrapRoll",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "Plate",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Frequency",
+        "HighReach",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "PlayingCards",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Plunger",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "red"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "PolaroidPhoto",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "PorcelainBowl",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "PorcelainTealight",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "PorcelainVase",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "PortableFan",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "PortableProjector",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Postcard",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "PostcardBundle",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "Poster",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "Pot",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "Potato",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "brown",
+        "yellow"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "PottedSucculent",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "gray",
+        "green"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "PourOverDripper",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "PowerBank",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "gray"
+      ],
+      "profiles": [
+        "Stockpiler",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "PowerStrip",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Efficient",
+        "Frequency",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "PrecisionCutter",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "PressedFlower",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "pink",
+        "purple",
+        "yellow"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "PrinterInkCartridge",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "cyan",
+        "magenta",
+        "yellow"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "PrinterPaperReam",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Protractor",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "PumiceStone",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "PushPinSet",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "red",
+        "yellow"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "Razor",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "silver"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient",
+        "Frequency",
+        "HighReach",
+        "Ladybug",
+        "LowReach",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "RazorCartridgePack",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "ReadingGlasses",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "tortoise"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "ReadingLamp",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "RechargeableBatteries",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "green"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "RecipeCard",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "RecordPlayer",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "wood"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "ReedDiffuser",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "amber",
+        "black",
+        "transparent"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Room",
+        "Visual"
+      ]
+    },
+    {
+      "name": "RemoteControl",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Frequency",
+        "HighReach",
+        "Ladybug",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "ReusableShoppingBag",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green"
+      ],
+      "profiles": [
+        "Efficient",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "ReusableStraw",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "steel",
+        "transparent"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "RibbonRoll",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "gold",
+        "red",
+        "white"
+      ],
+      "profiles": [
+        "Thematic"
+      ]
+    },
+    {
+      "name": "RiceBag",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "RiceCooker",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Zonal"
+      ]
+    },
+    {
+      "name": "RollingPin",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Bee",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "RubikCube",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "Ruler",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "metal",
+        "transparent"
+      ],
+      "profiles": [
+        "Bee",
+        "Ladybug",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "SafetyPinSet",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "SafetyRazor",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "SaltBag",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "SaltGrinder",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "SaltShaker",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "silver",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Efficient",
+        "HighReach"
+      ]
+    },
+    {
+      "name": "SaucePan",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Room"
+      ]
+    },
+    {
+      "name": "Scarf",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "HighReach",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "ScentedCandle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Sentimental",
+        "Visual"
+      ]
+    },
+    {
+      "name": "Scissors",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "red"
+      ],
+      "profiles": [
+        "Bee",
+        "Ladybug",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "ScreenCleaningSpray",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "ScreenCleaningWipes",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "ScrubBrush",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Efficient"
+      ]
+    },
+    {
+      "name": "Sculpture",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "bronze",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "Seashell",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "pink",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "SewingKit",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "SewingMachine",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "ShampooBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "purple"
+      ],
+      "profiles": [
+        "Frequency",
+        "LowReach",
+        "Room",
+        "Stockpiler",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "ShavingCreamCan",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Thematic"
+      ]
+    },
+    {
+      "name": "SheetPan",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "silver"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "ShippingTapeRoll",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "brown",
+        "transparent"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "ShoeHorn",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "wood"
+      ],
+      "profiles": [
+        "Cricket",
+        "Efficient"
+      ]
+    },
+    {
+      "name": "ShoePair",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown",
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "ShoePolishKit",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "ShowerCap",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "ShowerGelBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "purple"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "ShowerLoofah",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "ShowerSponge",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "white",
+        "yellow"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "ShowerSqueegee",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "SiliconeSpatula",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "red"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "SilkScarf",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Visual"
+      ]
+    },
+    {
+      "name": "SilkSleepMask",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "navy"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "SilkThread",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "gray",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "SingleStemFlower",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "red",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "SingleTaperCandle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "Sketchbook",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown",
+        "gray"
+      ],
+      "profiles": [
+        "Bee",
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "SleepMask",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "navy"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient",
+        "Room",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Slippers",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "gray"
+      ],
+      "profiles": [
+        "LowReach",
+        "Room"
+      ]
+    },
+    {
+      "name": "Smartwatch",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "SnackBarPack",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "brown",
+        "red"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "SnowGlobe",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "SoapBar",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Cluttercore",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "SoapBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "blue",
+        "green",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "SoapDispenser",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "HighReach",
+        "Room",
+        "Visual",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "SocksPair",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Ladybug",
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "SouvenirFigurine",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "bronze",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "SouvenirMap",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "SpaceHeater",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Zonal"
+      ]
+    },
+    {
+      "name": "Spatula",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "red"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "SpiceJar",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "transparent"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Cluttercore",
+        "HighReach",
+        "Taxonomic",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Spoon",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "SprayBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "StainRemoverStick",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Efficient"
+      ]
+    },
+    {
+      "name": "Stapler",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "red"
+      ],
+      "profiles": [
+        "Efficient",
+        "Frequency",
+        "Ladybug",
+        "Room"
+      ]
+    },
+    {
+      "name": "StapleRemover",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Statue",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "bronze",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "StickyNotes",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "green",
+        "pink",
+        "yellow"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Frequency",
+        "Ladybug",
+        "LowReach",
+        "Room",
+        "Taxonomic",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "StickyTabSet",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "pink",
+        "yellow"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "StockPot",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    },
+    {
+      "name": "StonewareCup",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "StreamingDongle",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "StringLights",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Visual"
+      ]
+    },
+    {
+      "name": "StuffedAnimal",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "brown",
+        "gray",
+        "multicolor",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "StylusPen",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "SugarBag",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "SugarJar",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Sunglasses",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown"
+      ],
+      "profiles": [
+        "Efficient",
+        "Ladybug",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "SunscreenTube",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "TableClock",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "TableTopDecor",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "gold",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "TapeDispenser",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Efficient",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "TapeRoll",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent"
+      ],
+      "profiles": [
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Tapestry",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "multicolor"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "TeaBagBox",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Teacup",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Visual"
+      ]
+    },
+    {
+      "name": "TeaInfuser",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "TealightCandle",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "TeaPack",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "green"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Teapot",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental",
+        "Visual"
+      ]
+    },
+    {
+      "name": "TeaTowel",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "striped",
+        "white"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "TeddyBear",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "beige",
+        "brown"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "TennisRacket",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "ThermalBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "steel"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Thermometer",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "ThrowBlanket",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "gray",
+        "green"
+      ],
+      "profiles": [
+        "HighReach",
+        "Visual"
+      ]
+    },
+    {
+      "name": "ThrowPillow",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "blue",
+        "gray",
+        "green"
+      ],
+      "profiles": [
+        "Frequency",
+        "Room",
+        "Taxonomic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "TicketStub",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "cream",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "TissueBox",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "pattern",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Efficient"
+      ]
+    },
+    {
+      "name": "TissueBoxCover",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "stone",
+        "white",
+        "wood"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "TissuePack",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "pattern",
+        "white"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "Toaster",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "LowReach",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "ToiletPaper",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "ToiletPaperPack",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "ToiletPaperRoll",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "white"
+      ],
+      "profiles": [
+        "Frequency",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "Tomato",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "Tongs",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee",
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "TongueScraper",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Toothbrush",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "pink",
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient",
+        "Frequency",
+        "HighReach",
+        "Ladybug",
+        "LowReach",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "ToothbrushPack",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "green",
+        "pink",
+        "white"
+      ],
+      "profiles": [
+        "Stockpiler"
+      ]
+    },
+    {
+      "name": "Toothpaste",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "white"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient",
+        "Frequency",
+        "HighReach",
+        "Ladybug",
+        "LowReach",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "ToteBag",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "black",
+        "blue"
+      ],
+      "profiles": [
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Towel",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "blue",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Frequency",
+        "LowReach",
+        "Room",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "ToyMonkey",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "brown"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "TravelAdapter",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "TravelMug",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "TravelPostcard",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "TravelScale",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Tripod",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Butterfly"
+      ]
+    },
+    {
+      "name": "Trophy",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "gold",
+        "silver"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "TShirt",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "red",
+        "white"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "TVRemote",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Ladybug",
+        "LowReach"
+      ]
+    },
+    {
+      "name": "Tweezers",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "Typewriter",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "Umbrella",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "red"
+      ],
+      "profiles": [
+        "Efficient",
+        "Stockpiler",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "USBDrive",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "silver"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Frequency",
+        "HighReach",
+        "LowReach",
+        "Room",
+        "Taxonomic",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "USBHub",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "UtilityKnife",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "yellow"
+      ],
+      "profiles": [
+        "Bee",
+        "Efficient"
+      ]
+    },
+    {
+      "name": "VanityMirror",
+      "fragile": true,
+      "room_hints": [
+        "Bathroom",
+        "Bedroom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "Sentimental",
+        "Visual"
+      ]
+    },
+    {
+      "name": "Vase",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "blue",
+        "transparent",
+        "white"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "VegetablePeeler",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "VelvetCushion",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "emerald",
+        "gray",
+        "navy"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "VelvetHanger",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "black"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "VinegarBottle",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "brown",
+        "transparent"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "VintageTin",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "blue",
+        "cream",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "Cluttercore"
+      ]
+    },
+    {
+      "name": "VinylRecord",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black"
+      ],
+      "profiles": [
+        "Cluttercore",
+        "Cricket",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "WallClock",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver",
+        "white"
+      ],
+      "profiles": [
+        "HighReach"
+      ]
+    },
+    {
+      "name": "Wallet",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "brown"
+      ],
+      "profiles": [
+        "Frequency",
+        "Ladybug",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Washcloth",
+      "fragile": false,
+      "room_hints": [
+        "Bathroom"
+      ],
+      "source": "generated",
+      "color": [
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "WashiTape",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Cricket"
+      ]
+    },
+    {
+      "name": "Watch",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "black",
+        "gold",
+        "silver"
+      ],
+      "profiles": [
+        "AI2THOR",
+        "Ladybug"
+      ]
+    },
+    {
+      "name": "WaterBottle",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "Kitchen",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "steel"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Efficient",
+        "LowReach",
+        "Thematic",
+        "Zonal"
+      ]
+    },
+    {
+      "name": "WaterCarafe",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "smoke",
+        "transparent"
+      ],
+      "profiles": [
+        "HighReach",
+        "Room"
+      ]
+    },
+    {
+      "name": "WatercolorPalette",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "multicolor"
+      ],
+      "profiles": [
+        "Bee"
+      ]
+    },
+    {
+      "name": "WateringCan",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "blue",
+        "green"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "Webcam",
+      "fragile": true,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray"
+      ],
+      "profiles": [
+        "HighReach"
+      ]
+    },
+    {
+      "name": "Whisk",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "silver"
+      ],
+      "profiles": [
+        "Bee",
+        "Room",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "WhiteboardMarker",
+      "fragile": false,
+      "room_hints": [
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green",
+        "red"
+      ],
+      "profiles": [
+        "Bee",
+        "Butterfly",
+        "Thematic"
+      ]
+    },
+    {
+      "name": "WineBottle",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "ai2thor",
+      "color": [
+        "brown",
+        "clear",
+        "green"
+      ],
+      "profiles": [
+        "AI2THOR"
+      ]
+    },
+    {
+      "name": "WineGlass",
+      "fragile": true,
+      "room_hints": [
+        "Kitchen",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "transparent"
+      ],
+      "profiles": [
+        "HighReach",
+        "Visual"
+      ]
+    },
+    {
+      "name": "WinterCoat",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "brown"
+      ],
+      "profiles": [
+        "Zonal"
+      ]
+    },
+    {
+      "name": "WirelessMouse",
+      "fragile": false,
+      "room_hints": [
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "WoodenBeadsGarland",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "natural",
+        "white"
+      ],
+      "profiles": [
+        "Visual"
+      ]
+    },
+    {
+      "name": "WoodenSpoon",
+      "fragile": false,
+      "room_hints": [
+        "Kitchen"
+      ],
+      "source": "generated",
+      "color": [
+        "brown",
+        "wood"
+      ],
+      "profiles": [
+        "Butterfly",
+        "Cluttercore",
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "WoolThrow",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "beige",
+        "charcoal",
+        "gray"
+      ],
+      "profiles": [
+        "Exclusionist"
+      ]
+    },
+    {
+      "name": "WrappingPaperRoll",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "gold",
+        "green",
+        "red",
+        "silver"
+      ],
+      "profiles": [
+        "Thematic"
+      ]
+    },
+    {
+      "name": "Wristwatch",
+      "fragile": true,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "gold",
+        "silver"
+      ],
+      "profiles": [
+        "Taxonomic"
+      ]
+    },
+    {
+      "name": "Yearbook",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom",
+        "Office"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green"
+      ],
+      "profiles": [
+        "Sentimental"
+      ]
+    },
+    {
+      "name": "YogaMat",
+      "fragile": false,
+      "room_hints": [
+        "Bedroom",
+        "LivingRoom"
+      ],
+      "source": "generated",
+      "color": [
+        "black",
+        "blue",
+        "green",
+        "purple"
+      ],
+      "profiles": [
+        "LowReach"
+      ]
+    }
+  ]
+}
