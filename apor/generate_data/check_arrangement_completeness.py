@@ -33,7 +33,7 @@ def main() -> None:
     parser.add_argument(
         "--data_dir",
         type=Path,
-        default="/Users/samco/Local/LLMProfiler/LLMProfiler/data/006_gpt-4o_placements_09_09",
+        default=Path(__file__).resolve().parents[1] / "data",
         help="Directory containing profile JSON files.",
     )
     parser.add_argument(

@@ -2,6 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 .vscode/
-results/
+#results/
 apor/data/007_gemma-27b_placements_25_10_reduced40_unplaced
 .env

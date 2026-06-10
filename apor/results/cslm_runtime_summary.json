@@ -1,0 +1,25 @@
+{
+  "model": "contextsortlm_wfull_abstention",
+  "backend": "locally hosted Llama-3.3-70B-Instruct",
+  "included_profile_groups": [
+    "ExcluClutter",
+    "LowHigh",
+    "RoomFreq",
+    "TaxoEffi",
+    "ThemaLady"
+  ],
+  "excluded_runs": "Runs with names ending in 1024 were excluded.",
+  "n_profile_groups": 5,
+  "n_scenarios": 3792,
+  "total_wall_seconds": 76875.0,
+  "seconds_per_scenario": 20.272943037974684,
+  "warmup_seconds": 0.0,
+  "group_summaries": [
+    "apor/results/cslm_runtime_by_group/ExcluClutter/runtime_summary.json",
+    "apor/results/cslm_runtime_by_group/LowHigh/runtime_summary.json",
+    "apor/results/cslm_runtime_by_group/RoomFreq/runtime_summary.json",
+    "apor/results/cslm_runtime_by_group/TaxoEffi/runtime_summary.json",
+    "apor/results/cslm_runtime_by_group/ThemaLady/runtime_summary.json"
+  ],
+  "notes": "Weighted average across final non-1024 profile-shard runs; model warm-up skipped in recorded stats."
+}

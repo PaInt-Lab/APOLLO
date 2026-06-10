@@ -13,6 +13,7 @@ import copy
 import json
 import pickle as pkl
 import random
+import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
 
@@ -36,14 +37,23 @@ def load_object_vocab(objects_path: Path) -> List[str]:
     return names
 
 
-def union_object_names(scenes: List[Dict[str, Any]]) -> List[str]:
+def strip_instance_suffix(name: str) -> str:
+    return re.sub(r"_\d+$", "", name)
+
+
+def dataset_object_vocab(scenes: List[Dict[str, Any]]) -> List[str]:
     names = []
     seen = set()
     for scene in scenes:
         for obj in scene.get("object_list", []) or []:
             if not isinstance(obj, dict):
                 continue
-            name = obj.get("name")
+            canonical = obj.get("canonical_name")
+            if isinstance(canonical, str):
+                name = canonical
+            else:
+                raw_name = obj.get("name")
+                name = strip_instance_suffix(raw_name) if isinstance(raw_name, str) else None
             if isinstance(name, str) and name not in seen:
                 names.append(name)
                 seen.add(name)
@@ -272,6 +282,12 @@ def main():
     ap.add_argument("--out", required=True, help="Output folder for preprocessed data")
     ap.add_argument("--seed", type=int, default=42, help="Random seed")
     ap.add_argument(
+        "--num_arr",
+        type=int,
+        default=6,
+        help="Expected number of arrangements per (user, env) group.",
+    )
+    ap.add_argument(
         "--objects_json",
         type=str,
         default="data/objects/objects.json",
@@ -292,7 +308,7 @@ def main():
     scenes = load_filtered_pickle(Path(args.dataset))
 
     base_vocab = load_object_vocab(Path(args.objects_json))
-    dataset_vocab = union_object_names(scenes)
+    dataset_vocab = dataset_object_vocab(scenes)
     object_vocab = build_object_vocab(base_vocab, dataset_vocab)
 
     grouped = group_by_user_env(scenes)
@@ -305,8 +321,11 @@ def main():
     total_variants = 0
     skipped_variants = 0
 
+    expected_group_size = args.num_arr
+    expected_observed_count = max(expected_group_size - 1, 0)
+
     for (user_id, env_id), entries in grouped.items():
-        if len(entries) != 6:
+        if len(entries) != expected_group_size:
             skipped_groups += 1
             continue
         n_groups += 1
@@ -322,7 +341,7 @@ def main():
             others = [
                 scene for scene in pool if scene["scene_id"] != target["scene_id"]
             ]
-            if len(others) != 5:
+            if len(others) != expected_observed_count:
                 continue
 
             goal_slim = slim_arr(target)
@@ -415,7 +434,7 @@ def main():
     with surfaces_path.open("w", encoding="utf-8") as f:
         json.dump(surfaces_by_group, f, ensure_ascii=False, indent=2)
 
-    print(f"✅ Groups kept: {n_groups}, skipped (size != 6): {skipped_groups}")
+    print(f"✅ Groups kept: {n_groups}, skipped (size != {expected_group_size}): {skipped_groups}")
     print(
         f"✅ Variants saved: {len(scenarios)} (raw attempted: {total_variants}, skipped: {skipped_variants})"
     )

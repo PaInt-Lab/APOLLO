@@ -1,0 +1,16 @@
+{
+  "assistant_model": "gpt-4o",
+  "cache_dir": "results/unseen_env/contextsortlm_runtime_cache_fresh",
+  "cache_hits": 9845,
+  "cache_misses": 7556,
+  "clean_model": "gpt-4o",
+  "model": "contextsortlm",
+  "n_rule_prompts_total": 17401,
+  "n_scenes_skipped_existing": 0,
+  "n_scenes_total": 3507,
+  "n_scenes_written": 3507,
+  "out_dir": "results/unseen_env/contextsortlm_runtime_fresh",
+  "rule_model": "gpt-4o",
+  "time_wall_s": 17008.41418820806,
+  "wall_s_per_written_scene": 4.849847216483621
+}

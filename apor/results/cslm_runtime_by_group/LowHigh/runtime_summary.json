@@ -1,0 +1,21 @@
+{
+  "profile_group": "LowHigh",
+  "source_job": "contextsortlm_wfullabs_10805396",
+  "profiles": [
+    "LowReach",
+    "HighReach"
+  ],
+  "model": "contextsortlm_wfull_abstention",
+  "seed": 42,
+  "num_arr": 6,
+  "warmup_seconds": 0.0,
+  "pipeline_seconds": 16631.0,
+  "total_wall_seconds": 16631.0,
+  "scenario_count": 799,
+  "prediction_count": 799,
+  "preprocessed_scenario_count": 799,
+  "filtered_scenario_count": 180,
+  "seconds_per_scenario": 20.81476846057572,
+  "scenario_count_source": "predictions",
+  "notes": "Derived from final non-1024 APOR contextsortlm_wfullabs_jobs pipeline_stats.json."
+}

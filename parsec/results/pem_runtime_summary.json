@@ -1,0 +1,17 @@
+{
+  "cache_hits": 3079,
+  "cache_misses": 428,
+  "model": "run_paintMLP_pairwisescoring_globalcontext_v4",
+  "n_scenes_skipped_existing": 0,
+  "n_scenes_total": 3507,
+  "n_scenes_written": 3507,
+  "n_train_calls": 428,
+  "n_training_instances_total": 48850,
+  "time_build_instances_s": 0.06870015524327755,
+  "time_eval_s": 0.26826158491894603,
+  "time_predict_s": 0.5864851626101881,
+  "time_train_s": 324.97089160606265,
+  "time_wall_s": 358.32375275017694,
+  "time_write_s": 0.8876312754582614,
+  "wall_s_per_written_scene": 0.10217386733680552
+}

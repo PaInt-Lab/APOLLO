@@ -1,0 +1,22 @@
+{
+  "dataset": "results/runtime_measure_PULSE/surface_pairwisescoring_globalcontext_v4/preprocessed/scenarios.pkl",
+  "infer_s_per_infer_call": 0.0006134191855763722,
+  "infer_s_per_written_scenario": 0.0006134191855763722,
+  "model": "surface_pairwisescoring_globalcontext_v4",
+  "n_actionables_total": 33793,
+  "n_infer_calls": 3800,
+  "n_scenarios_skipped_insufficient_train": 0,
+  "n_scenarios_total": 3800,
+  "n_scenarios_written": 3800,
+  "n_train_calls": 900,
+  "n_training_instances_total": 126644,
+  "out_dir": "results/runtime_measure_PULSE/surface_pairwisescoring_globalcontext_v4/predictions/007_gemma-27b_placements_25_10_reduced40_unplaced",
+  "time_build_instances_s": 0.4026282033883035,
+  "time_infer_s": 2.3309929051902145,
+  "time_merge_s": 0.252804571762681,
+  "time_train_s": 2410.769667368848,
+  "time_wall_s": 2416.457671375014,
+  "time_write_s": 2.1646694811061025,
+  "train_s_per_train_call": 2.6786329637431643,
+  "wall_s_per_written_scenario": 0.6359099135197405
+}

@@ -1,0 +1,21 @@
+{
+  "profile_group": "ExcluClutter",
+  "source_job": "contextsortlm_wfullabs_10840952",
+  "profiles": [
+    "Exclusionist",
+    "Cluttercore"
+  ],
+  "model": "contextsortlm_wfull_abstention",
+  "seed": 42,
+  "num_arr": 6,
+  "warmup_seconds": 0.0,
+  "pipeline_seconds": 15077.0,
+  "total_wall_seconds": 15077.0,
+  "scenario_count": 678,
+  "prediction_count": 678,
+  "preprocessed_scenario_count": 678,
+  "filtered_scenario_count": 180,
+  "seconds_per_scenario": 22.237463126843657,
+  "scenario_count_source": "predictions",
+  "notes": "Derived from final non-1024 APOR contextsortlm_wfullabs_jobs pipeline_stats.json."
+}

@@ -1,0 +1,21 @@
+{
+  "profile_group": "RoomFreq",
+  "source_job": "contextsortlm_wfullabs_10840945",
+  "profiles": [
+    "Room",
+    "Frequency"
+  ],
+  "model": "contextsortlm_wfull_abstention",
+  "seed": 42,
+  "num_arr": 6,
+  "warmup_seconds": 0.0,
+  "pipeline_seconds": 12011.0,
+  "total_wall_seconds": 12011.0,
+  "scenario_count": 763,
+  "prediction_count": 763,
+  "preprocessed_scenario_count": 763,
+  "filtered_scenario_count": 180,
+  "seconds_per_scenario": 15.741808650065531,
+  "scenario_count_source": "predictions",
+  "notes": "Derived from final non-1024 APOR contextsortlm_wfullabs_jobs pipeline_stats.json."
+}
